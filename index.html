@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
+<script>
+/* Eingeschweißte QR-Codes und NFC-Sticker zum Ein- und Ausstempeln zeigen noch auf diese Adresse.
+   Die gehen sofort weiter, ohne Hinweis, damit das Stempeln so schnell bleibt wie vorher. */
+if (/^\/(Dienst|Anmelden)(\.html)?\/?$/i.test(location.pathname)) {
+  location.replace("https://xn--dortmunder-sportsttten-i5b.de/" + (/^\/a/i.test(location.pathname) ? "Anmelden" : "Dienst") + location.search + location.hash);
+}
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Wir sind umgezogen</title>
